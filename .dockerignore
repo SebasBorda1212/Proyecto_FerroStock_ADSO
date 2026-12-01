@@ -1,0 +1,19 @@
+# Entornos virtuales locales
+venv/
+.venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Bases de datos locales y archivos estáticos compilados
+db.sqlite3
+staticfiles/
+
+# Control de versiones y editores
+.git/
+.gitignore
+.vscode/
+.env
